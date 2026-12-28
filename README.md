@@ -98,7 +98,7 @@ I am an Informatics Engineering undergraduate who builds web products end to end
 
 <div align="center">
 
-<img width="100%" src="https://activity-graph.vercel.app/graph?username=aditia-prtm&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=e9d5ff&area=true&area_color=4c1d95&hide_border=true" alt="Contribution activity graph" />
+<img width="100%" src="https://activity-graph.vercel.app/graph?username=aditia-prtm&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=e9d5ff&area=true&area_color=4c1d95&hide_border=true&days=60" alt="Contribution activity graph" />
 
 </div>
 
